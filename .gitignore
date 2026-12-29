@@ -1,0 +1,29 @@
+# Production credentials and runtime authentication
+/config/admin.php
+/data/admin-auth.json
+/data/admin-auth.json.tmp
+
+# Production content and uploads (only .example.json templates are tracked)
+/data/*.json
+!/data/*.example.json
+/assets/uploads/*
+!/assets/uploads/.htaccess
+!/assets/uploads/.gitkeep
+!/assets/uploads/gallery/
+!/assets/uploads/media/
+/assets/uploads/gallery/*
+/assets/uploads/media/*
+!/assets/uploads/gallery/.gitkeep
+!/assets/uploads/media/.gitkeep
+
+# Local/deployment artifacts
+.env
+.env.*
+*.log
+*.sql
+*.zip
+*.tar.gz
+*.bak
+*.old
+.DS_Store
+Thumbs.db
